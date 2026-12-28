@@ -1,5 +1,7 @@
 # Attendance & Overtime Payroll Automation
 
+> **Portfolio Note:** Built as part of internal e-commerce and operations automation tooling (originally committed under company dev account `homecartelmarketing-lgtm`, mirrored here for portfolio review).
+
 Full-stack semi-monthly payroll and attendance console built with **Next.js 15, React 19, TypeScript, and PostgreSQL/Supabase**. Automatically ingests employee Time In / Time Out records from Zoho Forms (via OAuth 2.0, webhooks, or CSV fallback), pairs daily punches, routes overtime and attendance exceptions to HR approval queues, computes pay using a 44-code Philippine day-type rules engine, and exports payroll-ready Excel registers and printable DTR statements.
 
 ## Architecture
